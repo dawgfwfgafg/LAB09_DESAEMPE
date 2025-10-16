@@ -1,0 +1,6 @@
+@LAB09_MAMANI_HostAddress = http://localhost:5177
+
+GET {{LAB09_MAMANI_HostAddress}}/weatherforecast/
+Accept: application/json
+
+###
